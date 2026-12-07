@@ -1,107 +1,55 @@
 # Stock Data AI Assistant
 
-## What is This?
-An AI assistant that helps you understand stock market data. It fetches real stock information and explains it in simple terms. Perfect for learning about finance and AI together.
+A Python-based assistant project for working with stock-market data. The repository contains a primary Python application, dependency list and environment-variable example file.
 
-- Working with financial APIs
-- Processing real-time data with AI
-- Creating conversational AI assistants
-- Combining multiple data sources
+## Project scope
 
-## Prerequisites
-- Python 3.8 or higher
-- Basic Python knowledge
-- OpenAI API key (get one at https://platform.openai.com)
-- No stock API key needed (uses free Yahoo Finance data)
+Stock-data assistant workflow implemented in Python; configuration example kept separately from secrets; installable dependencies listed in `requirements.txt`. Review the source and provider requirements before requesting live market data.
 
-## Step-by-Step Guide
+## Technology
 
-### Step 1: Install Dependencies
+Python; dependencies are listed in `requirements.txt`.
+
+## Getting started
+
+### Prerequisites
+
+- Node.js 20 or later and npm for the JavaScript/TypeScript application.
+- Git.
+- Any external services required by the source code (for example, Supabase) with credentials configured locally.
+
+### Installation
+
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/Dev-raj3868/Stock-Data-AI-Assistant.git
+cd Stock-Data-AI-Assistant
+npm install
 ```
 
-### Step 2: Set Up Your API Key
-Create a `.env` file in this directory:
-```
-OPENAI_API_KEY=your-api-key-here
-```
+Create a local `.env` file only when required by the application. Use variable names from the project's configuration/code or a safe example file; never commit real API keys, passwords, tokens or production credentials.
 
-### Step 3: Run the Assistant
+### Run locally
+
 ```bash
-python stock_assistant.py
+npm run dev
 ```
 
-### Step 4: Ask Questions
-Ask questions about stocks like:
-- "What's the current price of Apple stock?"
-- "Show me Tesla's performance today"
-- "Compare Microsoft and Google stocks"
+For a production build, run `npm run build`. Use `npm run preview` or `npm run start` only when the corresponding script exists in `package.json`.
 
-## How It Works
-1. **User Question**: You ask about a stock
-2. **Fetch Data**: Gets current stock information
-3. **AI Analysis**: AI analyzes and explains the data
-4. **Simple Explanation**: Returns answer in easy-to-understand language
+## Configuration and security
 
-## Files
-- `stock_assistant.py`: Main application code
-- `requirements.txt`: Python dependencies
-- `.env`: Your API key (create this yourself)
+- Keep secrets in local environment variables or your hosting provider's secret manager.
+- Do not use real patient, customer or financial data in an unapproved development environment.
+- Apply authentication, authorization, validation and backend row-level access policies before deployment.
 
-## Features
-- Real-time stock prices
-- Price change tracking
-- Simple explanations
-- Multiple stock comparisons
-- Historical data (basic)
+## Project status
 
-## Stock Symbols
-Use standard stock ticker symbols:
-- AAPL = Apple
-- MSFT = Microsoft
-- GOOGL = Google
-- TSLA = Tesla
-- AMZN = Amazon
-- META = Meta (Facebook)
+This repository documents the implementation currently present in the source tree. Feature availability, external integrations and production readiness depend on the active configuration and deployment.
 
-## Important Notes
-⚠️ **This is for educational purposes only!**
-- Not financial advice
-- Data may have delays
-- Always verify important information
-- Consult professionals for investment decisions
+## License
 
-## Tips for Beginners
-- Start with well-known companies
-- Ask simple questions first
-- Learn ticker symbols gradually
-- Compare different stocks
-- Focus on understanding, not trading
+All rights are reserved. See [LICENSE](./LICENSE) for the project-specific usage restrictions.
 
-## Example Questions
-- "What is the current price of AAPL?"
-- "How did TSLA perform today?"
-- "Compare MSFT and GOOGL"
-- "What's the market cap of AMZN?"
-- "Explain the stock data for META"
+## Author
 
-## What You'll Understand
-- Stock prices and changes
-- Market capitalization
-- Trading volume
-- 52-week highs and lows
-- Basic financial metrics
-
-## Safety Features
-- Clear disclaimer on startup
-- Educational focus
-- No trading functionality
-- Read-only data access
-
-## Next Steps
-- Add charting capabilities
-- Include news sentiment
-- Track portfolio (paper trading)
-- Add technical indicators
-- Create alerts
+**Dev Raj** — [GitHub](https://github.com/Dev-raj3868)
